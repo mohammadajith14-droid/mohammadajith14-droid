@@ -1,6 +1,7 @@
 <div align="center">
   <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:7c3aed,100:ec4899&height=220&section=header&text=Mohammad%20Ajith&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Flutter%20%26%20Django%20Developer%20%7C%20Mobile%20%26%20Web%20Builder&descSize=18&descAlignY=58" width="100%" alt="Mohammad Ajith Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:7c3aed,100:ec4899&height=220&section=header&text=Mohammad%20Ajith&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Flutter%20%E2%80%A2%20Django%20Developer%20%7C%20Mobile%20%E2%80%A2%20Web%20Builder&descSize=18&descAlignY=58" width="100%" alt="Mohammad Ajith Banner" />
+  <br/>
 
   <!-- Typing SVG -->
   <a href="https://git.io/typing-svg">
